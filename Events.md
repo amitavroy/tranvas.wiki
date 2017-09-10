@@ -1,5 +1,7 @@
 ## Brief
-Any logged in User can see the list of Events and also create an Event.
+Any logged in User can see the list of Events and also create an Event. The User can also register for an event and un-register himself.
+
+An email will be sent in case the User has registered for an event.
 
 To create an Event the following details are mandatory:
 - Name
