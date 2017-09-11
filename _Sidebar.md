@@ -1,4 +1,4 @@
 **Events**
-Event listing
-Event Creation
-Event Register / Un-register
+- Event listing
+- Event Creation
+- Event Register / Un-register
